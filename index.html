@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>World Clock</h1>
+        <p class="subtitle">Current time in different time zones</p>
+        
+        <div class="clocks-grid">
+            <!-- Clock 1: UTC -->
+            <div class="clock-card">
+                <div class="timezone-name">UTC</div>
+                <div class="digital-clock" id="utc-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +0</div>
+            </div>
+
+            <!-- Clock 2: EST (New York) -->
+            <div class="clock-card">
+                <div class="timezone-name">New York</div>
+                <div class="digital-clock" id="est-clock">00:00:00</div>
+                <div class="timezone-offset">UTC -5</div>
+            </div>
+
+            <!-- Clock 3: CST (Chicago) -->
+            <div class="clock-card">
+                <div class="timezone-name">Chicago</div>
+                <div class="digital-clock" id="cst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC -6</div>
+            </div>
+
+            <!-- Clock 4: MST (Denver) -->
+            <div class="clock-card">
+                <div class="timezone-name">Denver</div>
+                <div class="digital-clock" id="mst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC -7</div>
+            </div>
+
+            <!-- Clock 5: PST (Los Angeles) -->
+            <div class="clock-card">
+                <div class="timezone-name">Los Angeles</div>
+                <div class="digital-clock" id="pst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC -8</div>
+            </div>
+
+            <!-- Clock 6: IST (India) -->
+            <div class="clock-card">
+                <div class="timezone-name">India</div>
+                <div class="digital-clock" id="ist-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +5:30</div>
+            </div>
+
+            <!-- Clock 7: CET (Paris) -->
+            <div class="clock-card">
+                <div class="timezone-name">Paris</div>
+                <div class="digital-clock" id="cet-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +1</div>
+            </div>
+
+            <!-- Clock 8: JST (Tokyo) -->
+            <div class="clock-card">
+                <div class="timezone-name">Tokyo</div>
+                <div class="digital-clock" id="jst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +9</div>
+            </div>
+
+            <!-- Clock 9: AEST (Sydney) -->
+            <div class="clock-card">
+                <div class="timezone-name">Sydney</div>
+                <div class="digital-clock" id="aest-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +10</div>
+            </div>
+
+            <!-- Clock 10: NZST (Auckland) -->
+            <div class="clock-card">
+                <div class="timezone-name">Auckland</div>
+                <div class="digital-clock" id="nzst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +12</div>
+            </div>
+
+            <!-- Clock 11: GST (Dubai) -->
+            <div class="clock-card">
+                <div class="timezone-name">Dubai</div>
+                <div class="digital-clock" id="gst-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +4</div>
+            </div>
+
+            <!-- Clock 12: SGT (Singapore) -->
+            <div class="clock-card">
+                <div class="timezone-name">Singapore</div>
+                <div class="digital-clock" id="sgt-clock">00:00:00</div>
+                <div class="timezone-offset">UTC +8</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
